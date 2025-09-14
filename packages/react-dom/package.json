@@ -1,0 +1,20 @@
+{
+	"name": "react-dom",
+	"version": "1.0.0",
+	"description": "",
+	"module": "index.ts",
+	"dependencies": {
+		"shared": "workspace:*",
+		"react-reconciler": "workspace:*"
+	},
+	"exports": {
+		".": "./index.ts",
+		"./client": "./client.ts"
+	},
+	"peerDependencies": {
+		"react": "workspace:*"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC"
+}

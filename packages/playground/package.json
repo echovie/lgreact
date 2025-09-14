@@ -1,0 +1,11 @@
+{
+	"name": "playground",
+	"version": "1.0.0",
+	"dependencies": {
+		"react": "workspace:*",
+		"react-dom": "workspace:*"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC"
+}

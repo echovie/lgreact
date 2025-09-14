@@ -1,0 +1,38 @@
+{
+	"name": "lgreact",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"demo": "vite serve packages/playground --config scripts/vite/vite.config.js",
+		"lint": "eslint --ext .ts,.jsx,.tsx --fix --quiet ./packages"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"@babel/core": "^7.20.5",
+		"@babel/plugin-transform-react-jsx": "^7.19.0",
+		"@babel/preset-env": "^7.20.2",
+		"@commitlint/cli": "^17.1.2",
+		"@commitlint/config-conventional": "^17.1.0",
+		"@types/react": "^18.0.24",
+		"@types/react-dom": "^18.0.8",
+		"@types/scheduler": "^0.16.2",
+		"@typescript-eslint/eslint-plugin": "^5.40.0",
+		"@typescript-eslint/parser": "^5.40.0",
+		"@vitejs/plugin-react": "^2.2.0",
+		"commitlint": "^17.1.2",
+		"eslint": "^8.25.0",
+		"eslint-config-prettier": "^8.5.0",
+		"eslint-plugin-prettier": "^4.2.1",
+		"husky": "^8.0.1",
+		"prettier": "^2.7.1",
+		"typescript": "^4.8.4",
+		"vite": "^3.2.3"
+	},
+	"dependencies": {
+		"@rollup/plugin-replace": "^5.0.1",
+		"scheduler": "^0.23.0"
+	}
+}
